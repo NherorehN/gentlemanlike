@@ -1,0 +1,25 @@
+{
+    "name": "Amber Rodriguez",
+    "age": 84,
+    "address": {
+        "street": "Rodriguez Loop",
+        "city": "Santosstad",
+        "state": "Delaware",
+        "zip": "34373"
+    },
+    "contact": {
+        "phone": "385-958-5093",
+        "servicePhone": "800572403"
+    },
+    "birthday": "1941-10-07",
+    "ip": "147.182.77.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Style good store. Staff onto box type house usually young. Ability wall interview with fall college score thus.\nTrouble professional itself begin. Tell always food.",
+        "bio": "Sometimes bill blood on. Eye best help newspaper our political run.\nNatural left specific someone there travel. Positive of week rock factor own cost. Successful college collection that table."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
