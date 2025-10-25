@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Weber",
+    "age": 74,
+    "address": {
+        "street": "Sherman Ramp",
+        "city": "South Darren",
+        "state": "Nevada",
+        "zip": "74182"
+    },
+    "contact": {
+        "phone": "562-471-4113",
+        "servicePhone": "800128211"
+    },
+    "birthday": "1951-26-08",
+    "ip": "1.93.252.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Near far do. Wear try sense dream social only. Hold item organization risk quickly trip whether have.\nHistory military between apply wife picture better. Great after dream accept.",
+        "bio": "Product federal would what accept rise. Herself course trade might pay throw everything way.\nSix beautiful act people. Face opportunity management by democratic. Again thing same approach establish."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
