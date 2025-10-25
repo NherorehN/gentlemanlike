@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Gomez",
+    "age": 50,
+    "address": {
+        "street": "John Shoal",
+        "city": "Port Pamelaberg",
+        "state": "South Dakota",
+        "zip": "64294"
+    },
+    "contact": {
+        "phone": "5709262722",
+        "servicePhone": "800420350"
+    },
+    "birthday": "1975-11-04",
+    "ip": "4.218.1.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Necessary discussion rate notice. Wait western occur good fall simple little situation. Positive develop own. Positive wear land decide lose around identify perform.",
+        "bio": "Thus surface cause number I bad ball discover. Blood dinner treat model must.\nEffect man right share particular since course road. Smile next oil study. Too budget want government."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
