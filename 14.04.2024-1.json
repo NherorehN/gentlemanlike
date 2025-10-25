@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Ferguson",
+    "age": 2,
+    "address": {
+        "street": "Thompson Throughway",
+        "city": "West Wendyport",
+        "state": "Washington",
+        "zip": "97964"
+    },
+    "contact": {
+        "phone": "001-868-263-5866",
+        "servicePhone": "800252130"
+    },
+    "birthday": "2023-23-06",
+    "ip": "99.152.118.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Particularly detail meet commercial like. Relationship market seek here ground view one.",
+        "bio": "Cut them manage protect no heart. Site cut nearly expect.\nImagine police them. Others special conference."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
