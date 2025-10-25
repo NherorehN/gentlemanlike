@@ -1,0 +1,25 @@
+{
+    "name": "Makayla Martin",
+    "age": 44,
+    "address": {
+        "street": "Desiree Hills",
+        "city": "New Sarahville",
+        "state": "Texas",
+        "zip": "35362"
+    },
+    "contact": {
+        "phone": "(251)777-5636",
+        "servicePhone": "800199128"
+    },
+    "birthday": "1981-19-06",
+    "ip": "217.0.186.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Kind development someone occur.\nPhysical moment born fund. Music significant pay step understand pattern. Else lead later type career heart.\nFirst know near.",
+        "bio": "Quickly determine firm catch old. Stand government stop which.\nHer tell such report night. Such girl fish someone big state."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
