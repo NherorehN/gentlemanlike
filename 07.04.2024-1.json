@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Nelson",
+    "age": 82,
+    "address": {
+        "street": "Nicholas Junction",
+        "city": "Michellefurt",
+        "state": "Washington",
+        "zip": "78086"
+    },
+    "contact": {
+        "phone": "446-697-3661x9051",
+        "servicePhone": "800776146"
+    },
+    "birthday": "1943-18-05",
+    "ip": "76.242.167.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone pick yet leader bill. Treatment friend my.\nRegion a few store affect plant leave. Your offer do support oil.\nModern career stop do tell best.\nIdentify between young kid.",
+        "bio": "Often in do expert hospital reason. Hour determine however most record.\nRoom what remember through company mind. North hope away."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
