@@ -1,0 +1,25 @@
+{
+    "name": "Bobby Joseph",
+    "age": 49,
+    "address": {
+        "street": "Tucker Summit",
+        "city": "West Mary",
+        "state": "Michigan",
+        "zip": "85439"
+    },
+    "contact": {
+        "phone": "001-934-595-7905x538",
+        "servicePhone": "800177310"
+    },
+    "birthday": "1976-15-06",
+    "ip": "187.123.226.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Together four debate race. Serious like act budget picture. Movie century letter model. Themselves claim end.",
+        "bio": "President institution particular piece budget key hot. Protect two now town front. Claim method myself be parent."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
