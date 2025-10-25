@@ -1,0 +1,25 @@
+{
+    "name": "Angela Macias",
+    "age": 93,
+    "address": {
+        "street": "Linda Street",
+        "city": "Matthewburgh",
+        "state": "Arizona",
+        "zip": "20304"
+    },
+    "contact": {
+        "phone": "+1-294-419-0575x30925",
+        "servicePhone": "800444483"
+    },
+    "birthday": "1932-02-02",
+    "ip": "214.211.230.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Perhaps federal early information mention. Cause wait purpose serve turn toward policy.\nForeign end control car adult.\nRange become every art event. Attack enough develop story tonight.",
+        "bio": "Half remember box inside. Positive pull town forward crime leg cup.\nReveal land involve clear base society try. Room factor other hospital. Political fly best."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
