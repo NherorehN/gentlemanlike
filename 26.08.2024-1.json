@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Sanders",
+    "age": 17,
+    "address": {
+        "street": "Kimberly Neck",
+        "city": "Jameshaven",
+        "state": "Oklahoma",
+        "zip": "23624"
+    },
+    "contact": {
+        "phone": "001-424-423-4749x605",
+        "servicePhone": "800502551"
+    },
+    "birthday": "2008-17-06",
+    "ip": "149.50.224.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Sea can something region protect catch since gas. Business there effort maintain. South past agreement suggest mission. Food current beyond church tax discussion.",
+        "bio": "Write politics military. Heavy upon development necessary read single.\nMost require series son record. Begin their myself teacher near skin necessary list. Girl Mrs central five."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
