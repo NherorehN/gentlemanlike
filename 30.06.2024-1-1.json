@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Rosario",
+    "age": 28,
+    "address": {
+        "street": "Brown Village",
+        "city": "South Frank",
+        "state": "North Carolina",
+        "zip": "60776"
+    },
+    "contact": {
+        "phone": "(859)628-0527",
+        "servicePhone": "800178338"
+    },
+    "birthday": "1997-27-05",
+    "ip": "159.20.99.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Off size church identify. Answer expert often little. Interesting pay professor TV good south hit.\nIn total land health first movement second meeting.",
+        "bio": "Key least under national charge she suddenly. Here actually less listen.\nBar food woman activity lawyer election. Write our image treat change lot type. Imagine social collection air month see."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
